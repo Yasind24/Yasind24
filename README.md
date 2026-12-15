@@ -68,7 +68,7 @@ Outside my professional work, I build personal projects to learn hands-on, exper
 
 **A personal passion project, built independently to learn and help others.**
 
-[![SakhiSahay homepage: centre discovery, maps, and guided help](https://raw.githubusercontent.com/Yasind24/SakhiSahay/main/assets/sakhisahay-home.jpg)](https://sakhisahay.in)
+[![SakhiSahay homepage: illustrated hero with centre search, language selector, and quick exit](assets/sakhisahay-home.jpg)](https://sakhisahay.in)
 
 **Why I built it:** Someone very close to me experienced abuse and found it difficult to seek help because of social stigma. While looking for support, I discovered One Stop Centres—but information and guidance were scattered, and some apps required a login.
 
@@ -80,10 +80,17 @@ I built and hosted SakhiSahay to make that journey simpler. She later used it to
 - **One connected place:** Bring centre directories, maps, contact details, and directions together.
 - **Guidance that starts with the situation:** Help people move from what they are facing to relevant services and a next step.
 
+**Recent updates:**
+
+- **Works offline:** Once installed, directory search, centre details, and guided help keep working without a connection.
+- **Eight languages:** English, Hindi, Marathi, Bengali, Tamil, Telugu, Gujarati, and Kannada for the main controls and help categories.
+- **Quick exit:** One tap, or the Escape key, swaps the page for a blank one.
+- **A more trustworthy directory:** Automated checks on centre records, plus a simple form to report an outdated listing using only the record ID and issue type.
+
 [Open the application →](https://sakhisahay.in)  
 [Read the story and explore the code →](https://github.com/Yasind24/SakhiSahay#why-i-built-sakhisahay)
 
-**Built with:** React · TypeScript · Vite · Leaflet · Node.js / Express
+**Built with:** React · TypeScript · Vite · Tailwind CSS · Leaflet · PWA · Node.js / Express
 
 ### Meaningful AI: open skills and tools for working with AI
 
