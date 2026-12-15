@@ -68,7 +68,7 @@ Outside my professional work, I build personal projects to learn hands-on, exper
 
 **A personal passion project, built independently to learn and help others.**
 
-[![SakhiSahay homepage: centre discovery, maps, and guided help](https://raw.githubusercontent.com/Yasind24/SakhiSahay/main/assets/sakhisahay-home.jpg)](https://sakhisahay.in)
+[![SakhiSahay homepage: illustrated hero with centre search, language selector, and quick exit](assets/sakhisahay-home.jpg)](https://sakhisahay.in)
 
 **Why I built it:** Someone very close to me experienced abuse and found it difficult to seek help because of social stigma. While looking for support, I discovered One Stop Centres—but information and guidance were scattered, and some apps required a login.
 
