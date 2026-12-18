@@ -1,33 +1,29 @@
-# Mohamed Yasin
+![Mohamed Yasin — AI transformation in Energy and Utilities. I build what I advise on. Chennai, India.](assets/coast.svg)
 
-### AI transformation leader for Energy & Utilities. I build what I advise on.
+**Senior Consulting Manager, AI-Native Transformation · Cognizant**
 
-I combine utilities domain knowledge, consulting experience, and hands-on application development to turn business problems into working systems, and I lead the teams that deliver them.
+I lead a team of ten across the US and India building an enterprise semantic layer for a utility. My work draws on over a decade in water and power infrastructure and consulting. I still write the code, from the first prototype to the services behind it.
 
-My work spans understanding the workflow, designing the architecture, building the application, and making it useful to the people who operate it.
+[Professional work](#professional-work) · [Personal projects](#personal-projects) · [My toolkit](#my-toolkit) · [LinkedIn](https://linkedin.com/in/yasin-d)
 
-**Senior Consulting Manager, AI-Native Transformation · Cognizant**  
-I lead a cross-functional team of ten across the US and India building an enterprise semantic layer for a utility on Looker and BigQuery, and I architected a Claude-orchestrated customer-intelligence platform on Databricks. Agentic AI on GCP is my daily work.
+## Contribution skyline
 
-[Browse my projects](https://github.com/Yasind24?tab=repositories) · [Connect on LinkedIn](https://linkedin.com/in/yasin-d)
+[![GitHub contributions over the past year, arranged by week from left to right](assets/skyline.svg)](https://github.com/Yasind24?tab=overview)
 
----
+Each building represents a week. Taller buildings with more lights mark busier weeks.
 
-## What I bring
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="Public repositories, stars, active days over the past year, primary languages and recent project pushes">
+</picture>
 
-| Capability | How I apply it |
-| --- | --- |
-| **Domain understanding** | Over ten years across water, power and utility infrastructure and Energy & Utilities consulting, with an understanding of operational workflows and constraints. |
-| **Consulting and architecture** | Connecting business needs, stakeholder decisions, and enterprise system design. |
-| **Team leadership** | Leading a cross-functional delivery team across the US and India, and training it to build AI-natively. |
-| **Hands-on delivery** | Building applications and AI workflows, from the user experience to backend services and integrations. |
-| **AI-native development** | Using Claude, Codex, Antigravity, and Cursor throughout the building process, with ownership of the design decisions and resulting application. |
+[Browse all repositories →](https://github.com/Yasind24?tab=repositories)
 
-## Enterprise focus
+## My path
 
-Energy & Utilities · Lead-to-Cash workflows · Agentic systems · Enterprise AI delivery
+![Mechanical engineering, infrastructure consulting, MBA at SPJIMR, management consulting and AI transformation](assets/path.svg)
 
-**AI and architecture:** GCP · Vertex AI · Agent Builder · Claude API · Python · MCP · LangGraph
+At L&amp;T, Tata and VA Tech Wabag, I learned to start with the people operating a system. Today I bring that habit to utility sales, billing and customer intelligence.
 
 ## Professional work
 
@@ -35,85 +31,96 @@ Energy & Utilities · Lead-to-Cash workflows · Agentic systems · Enterprise AI
 
 [![Enterprise Data to AI — data flows from a hydroelectric dam through a semantic layer into a conversational answer](assets/enterprise-data-to-ai.jpg)](https://github.com/Yasind24/enterprise-data-to-ai)
 
-Turning fragmented enterprise data and business logic into usable AI experiences.
+When two dashboards disagree on what counts as an active customer, which answer should an AI agent use? My work starts with the definitions behind the numbers.
 
-- **Databricks:** I architected a customer-intelligence platform for a utility's sales team. Claude orchestrates a Databricks Supervisor Agent over many Genie spaces, alongside a web-search agent and MCP tools, for cross-sell, upsell and renewal research.
-- **Looker:** I lead the build of an enterprise semantic layer over BigQuery: 2,000+ attributes across four domain groups, extracted from thousands of dashboards. I designed an AI-automated dashboard-to-LookML process that cut the cycle per dashboard from 60 to 90 days to about a day of automation plus a few days of expert validation. It supplies the business context for a Gemini-powered, multi-agent platform.
+**Looker and BigQuery** · I lead a team mapping 2,000+ attributes across four domain groups. Our dashboard-to-LookML process took a 60–90 day cycle down to about a day of automation plus a few days of expert review.
 
-**Explore:** Professional case studies and an independent public demonstration using synthetic utility data.
+**Databricks** · I architected a customer intelligence platform for a utility sales team. Claude coordinates a Databricks Supervisor Agent, Genie spaces, web research and MCP tools to help the team investigate renewals and sales opportunities.
 
-**Status:** Initial case studies published; demonstration in development.
+[Read the case studies →](https://github.com/Yasind24/enterprise-data-to-ai) · A demonstration with synthetic utility data is in development.
 
-[Explore Enterprise Data to AI →](https://github.com/Yasind24/enterprise-data-to-ai)
+## Personal projects
 
-## My path
+```python
+class Yasin:
+    home = "Chennai, India"
+    building = [
+        "safer access to support",
+        "practical AI tools",
+        "Tamil language models",
+    ]
+    motto = "I build what I advise on."
+```
 
-Mechanical engineering → Infrastructure consulting → MBA at SPJIMR → Management consulting → AI-native transformation
-
-My experience across L&T, Tata, and VA Tech Wabag shapes how I think about systems, operational constraints, and delivery.
-
-## Writing & connection
-
-I write about AI, professional judgment, and the skills that remain valuable as building becomes more accessible—including my **AI vs Human Moats** series.
-
-[Find my writing and connect on LinkedIn →](https://linkedin.com/in/yasin-d)
-
-📍 Chennai, India
-
----
-
-## Explore my work
-
-Outside my professional work, I build personal projects to learn hands-on, experiment with AI tools, and turn that learning into something useful for people around me and the wider world.
-
-### SakhiSahay — helping people find support when they need it
-
-**A personal passion project, built independently to learn and help others.**
+### SakhiSahay
 
 [![SakhiSahay homepage: illustrated hero with centre search, language selector, and quick exit](assets/sakhisahay-home.jpg)](https://sakhisahay.in)
+
+I built SakhiSahay to help people in India find One Stop Centres, get directions and understand which services can help. It works offline after installation, supports eight languages and requires no account.
+
+<details>
+<summary>Why I built it and how it protects privacy</summary>
 
 **Why I built it:** Someone very close to me experienced abuse and found it difficult to seek help because of social stigma. While looking for support, I discovered One Stop Centres—but information and guidance were scattered, and some apps required a login.
 
 I built and hosted SakhiSahay to make that journey simpler. She later used it to find support and is now in safe hands, living peacefully.
 
-**Three choices behind the product:**
-
-- **No account required:** Let people explore help without a registration barrier.
-- **One connected place:** Bring centre directories, maps, contact details, and directions together.
-- **Guidance that starts with the situation:** Help people move from what they are facing to relevant services and a next step.
-
-**Recent updates:**
-
-- **Works offline:** Once installed, directory search, centre details, and guided help keep working without a connection.
-- **Eight languages:** English, Hindi, Marathi, Bengali, Tamil, Telugu, Gujarati, and Kannada for the main controls and help categories.
 - **Quick exit:** One tap, or the Escape key, swaps the page for a blank one.
 - **A more trustworthy directory:** Automated checks on centre records, plus a simple form to report an outdated listing using only the record ID and issue type.
 
-[Open the application →](https://sakhisahay.in)  
-[Read the story and explore the code →](https://github.com/Yasind24/SakhiSahay#why-i-built-sakhisahay)
+</details>
 
-**Built with:** React · TypeScript · Vite · Tailwind CSS · Leaflet · PWA · Node.js / Express
+[Open SakhiSahay →](https://sakhisahay.in) · [Explore the code →](https://github.com/Yasind24/SakhiSahay)
 
-### Meaningful AI: open skills and tools for working with AI
+### Meaningful AI
 
 [![Meaningful AI — a magnifying glass examines an idea beside a résumé checklist](assets/meaningful-ai.jpg)](https://github.com/Yasind24/meaningful-ai)
 
-Small, practical AI tools I build in the open, starting with Claude agent skills: one that stress-tests an idea before you commit to it, and one that gives an honest verdict on whether a role fits and then writes only from verified facts.
+Two open Claude skills for decisions where an honest answer matters. One stress-tests an idea before you commit to it. The other assesses your fit for a role and writes an application using only verified facts.
 
-[Explore Meaningful AI →](https://github.com/Yasind24/meaningful-ai)
+[Explore the skills →](https://github.com/Yasind24/meaningful-ai)
 
-### Kural GPT: a tiny GPT, built from scratch, that writes Thirukkural-style couplets
+### Kural GPT
 
 [![Kural GPT — palm-leaf manuscripts become a neural network above the Thiruvalluvar statue at sunset](assets/kural-gpt.jpg)](https://github.com/Yasind24/kural-gpt)
 
-I wanted to understand LLMs by building one rather than calling one. Kural GPT is a 14M-parameter GPT I built end to end: its own Tamil tokenizer, pretraining on Tamil Wikipedia, and fine-tuning on Thiruvalluvar's 1,330 kurals, all in six notebooks you can run on Colab.
+I built a 14M-parameter GPT from scratch to write Thirukkural-style couplets. I trained a Tamil tokenizer, pretrained the model on Tamil Wikipedia and fine-tuned it on Thiruvalluvar’s 1,330 kurals.
+
+Constrained decoding gets the meter right 93% of the time. About one couplet in a hundred is both new and meaningful. Thiruvalluvar’s job is safe.
+
+<details>
+<summary>Tokenizer, benchmarks and a flawed evaluation I caught</summary>
 
 - **Built from first principles:** an 8,192-token Tamil tokenizer (3 tokens per word, against GPT-2's 24) and a GPT small enough to read in one sitting.
 - **Reads unseen venbas better than a model 6.6× its size:** 3.06 vs 3.97 bits per character against a 91.6M-parameter Tamil model.
 - **Caught and fixed its own flawed evaluation:** the first meter checker passed 56% of word-swapped fakes; the strict one is 99.1% accurate.
-- **Honest about the limits:** constrained decoding gets the meter right 93% of the time, but couplets that are both new and meaningful stay at about 1 in 100. Thiruvalluvar's job is safe.
 
-[Try the demo →](https://huggingface.co/spaces/yasind24/kural-gpt-demo)  
-[Explore the notebooks and results →](https://github.com/Yasind24/kural-gpt)
+</details>
 
-**Built with:** PyTorch · Hugging Face tokenizers · Transformers · QLoRA · transformers.js
+[Try the demo →](https://huggingface.co/spaces/yasind24/kural-gpt-demo) · [Run the six notebooks →](https://github.com/Yasind24/kural-gpt)
+
+## My toolkit
+
+**AI and agents**
+
+[![Claude](assets/stack/claude.svg)](https://claude.ai) [![Gemini](assets/stack/googlegemini.svg)](https://gemini.google.com) [![LangGraph](assets/stack/langgraph.svg)](https://www.langchain.com/langgraph) [![Hugging Face](assets/stack/huggingface.svg)](https://huggingface.co)
+
+**Data and cloud**
+
+[![GCP](assets/stack/googlecloud.svg)](https://cloud.google.com) [![Databricks](assets/stack/databricks.svg)](https://www.databricks.com) [![BigQuery](assets/stack/googlebigquery.svg)](https://cloud.google.com/bigquery) [![Looker](assets/stack/looker.svg)](https://cloud.google.com/looker)
+
+**Engineering**
+
+[![Python](assets/stack/python.svg)](https://www.python.org) [![TypeScript](assets/stack/typescript.svg)](https://www.typescriptlang.org) [![React](assets/stack/react.svg)](https://react.dev) [![Node.js](assets/stack/nodedotjs.svg)](https://nodejs.org)
+
+**AI development**
+
+[![Claude Code](assets/stack/claudecode.svg)](https://claude.com/product/claude-code) [![Codex](assets/stack/codex.svg)](https://openai.com/codex) [![Cursor](assets/stack/cursor.svg)](https://cursor.com) [![Antigravity](assets/stack/antigravity.svg)](https://antigravity.google)
+
+## Connect on LinkedIn
+
+Every so often, I share what I’m thinking about, what I’m experimenting with and what I’m learning along the way.
+
+[See my posts and connect on LinkedIn →](https://linkedin.com/in/yasin-d)
+
+![Built with curiosity, from Chennai, India. Marina Beach at dusk.](assets/marina.svg)
