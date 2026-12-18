@@ -75,6 +75,8 @@ I built a 14M-parameter GPT from scratch to write Thirukkural-style couplets. I 
 
 Constrained decoding gets the meter right 93% of the time. About one couplet in a hundred is both new and meaningful. Thiruvalluvar’s job is safe.
 
+In the browser demo, every couplet that passes the meter check comes with a meaning in English and Tamil. A borrowed line shows the original kural’s meaning, and a new couplet shows the closest real kural, so you can see what the model was reaching for.
+
 <details>
 <summary>Tokenizer, benchmarks and a flawed evaluation I caught</summary>
 
