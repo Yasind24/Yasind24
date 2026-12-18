@@ -97,3 +97,17 @@ I built and hosted SakhiSahay to make that journey simpler. She later used it to
 Small, practical AI tools I build in the open, starting with Claude agent skills: one that stress-tests an idea before you commit to it, and one that gives an honest verdict on whether a role fits and then writes only from verified facts.
 
 [Explore Meaningful AI →](https://github.com/Yasind24/meaningful-ai)
+
+### Kural GPT: a tiny GPT, built from scratch, that writes Thirukkural-style couplets
+
+I wanted to understand LLMs by building one rather than calling one. Kural GPT is a 14M-parameter GPT I built end to end: its own Tamil tokenizer, pretraining on Tamil Wikipedia, and fine-tuning on Thiruvalluvar's 1,330 kurals, all in six notebooks you can run on Colab.
+
+- **Built from first principles:** an 8,192-token Tamil tokenizer (3 tokens per word, against GPT-2's 24) and a GPT small enough to read in one sitting.
+- **Reads unseen venbas better than a model 6.6× its size:** 3.06 vs 3.97 bits per character against a 91.6M-parameter Tamil model.
+- **Caught and fixed its own flawed evaluation:** the first meter checker passed 56% of word-swapped fakes; the strict one is 99.1% accurate.
+- **Honest about the limits:** constrained decoding gets the meter right 93% of the time, but couplets that are both new and meaningful stay at about 1 in 100. Thiruvalluvar's job is safe.
+
+[Try the demo →](https://huggingface.co/spaces/yasind24/kural-gpt-demo)  
+[Explore the notebooks and results →](https://github.com/Yasind24/kural-gpt)
+
+**Built with:** PyTorch · Hugging Face tokenizers · Transformers · QLoRA · transformers.js
