@@ -6,14 +6,6 @@ I lead a team of ten across the US and India building an enterprise semantic lay
 
 [Professional work](#professional-work) · [Personal projects](#personal-projects) · [My toolkit](#my-toolkit) · [LinkedIn](https://linkedin.com/in/yasin-d)
 
-## Contribution skyline
-
-[![GitHub contributions over the past year, arranged by week from left to right](assets/skyline.svg)](https://github.com/Yasind24?tab=overview)
-
-Each building represents a week. Taller buildings with more lights mark busier weeks.
-
-[Browse all repositories →](https://github.com/Yasind24?tab=repositories)
-
 ## My path
 
 ![Mechanical engineering, infrastructure consulting, MBA at SPJIMR, management consulting and AI transformation](assets/path.svg)
