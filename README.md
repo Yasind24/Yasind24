@@ -12,11 +12,6 @@ I lead a team of ten across the US and India building an enterprise semantic lay
 
 Each building represents a week. Taller buildings with more lights mark busier weeks.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="Public repositories, stars, active days over the past year, primary languages and recent project pushes">
-</picture>
-
 [Browse all repositories →](https://github.com/Yasind24?tab=repositories)
 
 ## My path
