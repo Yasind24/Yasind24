@@ -33,6 +33,8 @@ Energy & Utilities · Lead-to-Cash workflows · Agentic systems · Enterprise AI
 
 ### Enterprise Data to AI
 
+[![Enterprise Data to AI — data flows from a hydroelectric dam through a semantic layer into a conversational answer](assets/enterprise-data-to-ai.jpg)](https://github.com/Yasind24/enterprise-data-to-ai)
+
 Turning fragmented enterprise data and business logic into usable AI experiences.
 
 - **Databricks:** I architected a customer-intelligence platform for a utility's sales team. Claude orchestrates a Databricks Supervisor Agent over many Genie spaces, alongside a web-search agent and MCP tools, for cross-sell, upsell and renewal research.
@@ -94,11 +96,15 @@ I built and hosted SakhiSahay to make that journey simpler. She later used it to
 
 ### Meaningful AI: open skills and tools for working with AI
 
+[![Meaningful AI — a magnifying glass examines an idea beside a résumé checklist](assets/meaningful-ai.jpg)](https://github.com/Yasind24/meaningful-ai)
+
 Small, practical AI tools I build in the open, starting with Claude agent skills: one that stress-tests an idea before you commit to it, and one that gives an honest verdict on whether a role fits and then writes only from verified facts.
 
 [Explore Meaningful AI →](https://github.com/Yasind24/meaningful-ai)
 
 ### Kural GPT: a tiny GPT, built from scratch, that writes Thirukkural-style couplets
+
+[![Kural GPT — palm-leaf manuscripts become a neural network above the Thiruvalluvar statue at sunset](assets/kural-gpt.jpg)](https://github.com/Yasind24/kural-gpt)
 
 I wanted to understand LLMs by building one rather than calling one. Kural GPT is a 14M-parameter GPT I built end to end: its own Tamil tokenizer, pretraining on Tamil Wikipedia, and fine-tuning on Thiruvalluvar's 1,330 kurals, all in six notebooks you can run on Colab.
 
